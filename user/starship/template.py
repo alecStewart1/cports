@@ -1,5 +1,5 @@
 pkgname = "starship"
-pkgver = "1.25.1"
+pkgver = "1.27.0"
 pkgrel = 0
 build_style = "cargo"
 make_build_args = [
@@ -25,7 +25,7 @@ url = "https://starship.rs"
 source = (
     f"https://github.com/starship/starship/archive/refs/tags/v{pkgver}.tar.gz"
 )
-sha256 = "521306b14066ee7e332d998ef5b5b6455fdc6085c52e86b6316a7cdc37bae1d8"
+sha256 = "f1887ffa88a7ba437d2932501794047e28d03387996f7d1c364631c053cffc44"
 # generates completions with host binary
 options = ["!cross"]
 
