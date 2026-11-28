@@ -1,12 +1,12 @@
 pkgname = "distrobox"
-pkgver = "1.8.2.5"
+pkgver = "1.8.2.6"
 pkgrel = 0
 depends = ["curl", "podman", "polkit"]
 pkgdesc = "Use any Linux distribution inside your terminal"
 license = "GPL-3.0-only"
 url = "https://distrobox.it"
 source = f"https://github.com/89luca89/distrobox/archive/{pkgver}.tar.gz"
-sha256 = "0c3bc4785ee3be3b89f93abb7cc0a9f60e56989e81319af140a4b60403b18f80"
+sha256 = "693c85f44720f9c2be8691141eaa1dc2773ee37e63ae02fff8b838dcf54c413e"
 options = ["!lintcomp"]  # zsh _distrobox_running_containers
 
 
